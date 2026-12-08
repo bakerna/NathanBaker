@@ -1,0 +1,25 @@
+---
+title: "Curriculum Vitae"
+---
+
+::: {.callout-note appearance="minimal"}
+[Download my CV (PDF)](files/Baker_CV.pdf){.btn .btn-primary} <span class="todo">TODO: save a public version of your CV as `files/Baker_CV.pdf` (see the README; remove your phone number and home city).</span>
+:::
+
+## At a glance
+
+**Assistant Professor of Psychology**, Wright State University (2025–present)\
+**PhD**, Organizational Psychology, Michigan State University (2025)\
+**MA**, Organizational Psychology, Michigan State University (2022)\
+**BA**, Psychology (summa cum laude), The Ohio State University (2020)
+
+## Service
+
+- Editorial Board, *Occupational Health Science*
+- Ad hoc reviewer: *International Journal of Stress Management*, *Human Performance*, SIOP conference submissions
+- Director, Volunteer Program Assessment, Wright State University chapter (2025–present)
+- Tenure-track I-O position search committee, Wright State University (2025–2026)
+
+## Professional affiliations
+
+Society for Industrial and Organizational Psychology (SIOP) · Academy of Management (AOM)

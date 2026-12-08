@@ -1,0 +1,31 @@
+/* Page rhythm */
+main.content { max-width: 56rem; }
+h1.title { margin-bottom: 1.2rem; }
+h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 1px solid #d9dee3; font-size: 1.45rem; }
+h3 { margin-top: 1.6rem; font-size: 1.15rem; }
+
+/* Publications: hanging indent, tight spacing */
+.pubs ul { list-style: none; padding-left: 0; }
+.pubs li { padding-left: 1.6rem; text-indent: -1.6rem; margin-bottom: .85rem; line-height: 1.45; }
+.tag {
+  display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .03em;
+  text-transform: uppercase; text-indent: 0; padding: .05rem .45rem; margin-left: .35rem;
+  border-radius: 3px; background: #f3e6c4; color: #6b4e0a; vertical-align: .1em;
+}
+
+/* Research / industry cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.1rem; margin: 1.2rem 0; }
+.card-box { border: 1px solid #d9dee3; border-left: 4px solid #1b6f7a; border-radius: 4px; padding: .9rem 1.1rem; background: #fbfcfd; }
+.card-box h3 { margin-top: 0; font-size: 1.05rem; }
+.card-box p { margin-bottom: .3rem; font-size: .97rem; }
+
+/* News list on home page */
+.news { list-style: none; padding-left: 0; }
+.news li { margin-bottom: .5rem; }
+.news .when { display: inline-block; min-width: 3.6rem; font-weight: 600; color: #1b6f7a; }
+
+/* Placeholders you still need to edit */
+.todo { background: #fff4d6; border-radius: 3px; padding: 0 .25rem; }
+
+/* Home-page profile image */
+.about-image { border-radius: 50%; }

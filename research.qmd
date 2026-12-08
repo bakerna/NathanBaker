@@ -1,0 +1,46 @@
+---
+title: "Research"
+---
+
+My research asks how the social and emotional experience of work shapes people's careers, behavior, and well-being, and how organizations can use that knowledge. Four themes run through the work.
+
+<span class="todo">TODO: tighten these summaries in your own voice; each one is drafted from your CV.</span>
+
+## Themes
+
+### Emotions and social dynamics at work
+
+How do feelings spread, and how do social goals and needs shape what people do with them? I study emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people's basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.
+
+*Selected:* "Unhelpful Support: Threats to basic needs predict negative evaluations of help" (SIOP 2026); "How We Feel: Understanding the emergence of team emotions" (SIOP 2024); "Social Functions of Emotional Contagion" (SIOP 2023).
+
+### Leadership, personality, and individual differences
+
+Which personality traits predict leader emergence and effectiveness, and where does the signal sit: in broad traits or in narrower facets? My meta-analysis of personality facets, leader effectiveness, and leader emergence appeared in the *Journal of Applied Psychology* and was named an Editor's Choice article. I have also analyzed personality data for U.S. military branches and contributed to work on non-cognitive assessment for officer selection.
+
+*Selected:* Baker, Scott, Nye, Chernyshenko, Park, & Omori (2026), *Journal of Applied Psychology*.
+
+### Precarious work and the future of work
+
+What happens to workers' identities, needs, and career sustainability when work is platform-based, automated, or unstable? With colleagues, I have studied gig drivers' identity maintenance and basic need fulfillment, how technological change affects similar occupations, alternative careers for truck drivers in an era of autonomous vehicles (an NSF-funded project), and technostress among older workers.
+
+*Selected:* Van Fossen et al. (2025), *Journal of Organizational Behavior*; Van Fossen et al. (2026), *Career Development International*; Wang et al. (2023), *Transportation Research Interdisciplinary Perspectives*.
+
+### Well-being, health, and measurement
+
+How do stressors such as workplace violence, pandemic-era disruption, and exhaustion affect workers, and how do we measure the constructs that matter, such as meaningful purpose at work, with rigor? I work on occupational health psychology questions and on psychometric validation, and I care about the quality of survey research itself, including the costs of spam responses in online samples.
+
+*Selected:* Arnetz et al. (2025), *Journal of Advanced Nursing*; Agrawal et al. (2025), *Research Ethics*; Chang et al. (2021), *Occupational Health Science*.
+
+## Methods
+
+Meta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics
+
+## Current projects
+
+<span class="todo">TODO: list 2–4 active projects with a one-line description each, for example the small-business-manager seed project funded by the Lowman-Richardson grant. Remove anything you don't want public yet.</span>
+
+## Funding
+
+- **Lowman-Richardson Consulting and I-O Psychology Research Grant** (2026): seed project on the unique challenges faced by small business managers.
+- **National Defense Science and Engineering Graduate Fellowship**, Army Research Office (2022–2025): study of misinformation diffusion within networks.

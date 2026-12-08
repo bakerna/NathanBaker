@@ -1,0 +1,46 @@
+---
+title: "Join the Lab"
+---
+
+<span class="todo">TODO: give your lab a name (for example "The Work, Emotion & Social Dynamics Lab") and replace the heading text below.</span>
+
+My lab studies the social and emotional side of work: how emotions and support move through teams, what shapes leadership and career paths, and how people fare in precarious and fast-changing jobs. We work in the Industrial-Organizational and Human Factors Psychology program at Wright State University.
+
+## Prospective PhD students
+
+I am looking for graduate students who are curious about work, emotion, and social dynamics and who want to build strong quantitative and applied skills.
+
+**Questions I'd love to work on with you**
+
+- How do emotions, support, and social goals spread and shift in teams and over time?
+- What predicts leader emergence and effectiveness, beyond broad personality traits?
+- How do workers sustain careers and identities in precarious, platform-based, or automated work?
+- How can organizations measure and develop these things well?
+
+**What I look for**
+
+- Genuine interest in at least one of the topics above, and a record of curiosity (a thesis, research assistantship, or applied project)
+- Comfort with, or a strong appetite for, quantitative methods: multilevel modeling, structural equation modeling, meta-analysis, and psychometrics
+- Initiative and good collaboration habits
+
+**What you can expect**
+
+- Hands-on involvement in active projects from your first year, with a path to first-authored papers and conference presentations
+- Training in diary and longitudinal designs, meta-analysis, and psychometrics
+- Opportunities to do applied work through consulting-style projects and the department's Volunteer Program Assessment
+
+<span class="todo">TODO: edit the three lists above so they match how you actually run your lab and what you want, including funding or assistantship details and your expectations for authorship and meeting cadence.</span>
+
+### How to apply
+
+1. Apply to the PhD program through the university's graduate admissions. <span class="todo">TODO: add the link and the application deadline.</span>
+2. Mention my name as a faculty member you want to work with in your statement of purpose.
+3. Optionally, send me a short email (nathan.baker@wright.edu) with the subject line **"Prospective PhD student: Your Name."** Include your CV, a few sentences on the research questions that excite you, and your methods background.
+
+## Undergraduate and master's students
+
+<span class="todo">TODO: add a short note on whether you take undergraduate or master's research assistants, how often, and what the commitment looks like.</span>
+
+## Lab members
+
+<span class="todo">TODO: add current students and collaborators when you have them (photo, name, one-line interests), or delete this section for now.</span>
