@@ -24,7 +24,7 @@ website:
         href: industry.qmd
       #- text: "Teaching"
       #  href: teaching.qmd
-      - text: "Vitae and Teaching"
+      - text: "Vita and Teaching"
         href: cv.qmd
   page-footer:
     left: "© 2026 Nathan Baker"
