@@ -1,68 +1,5 @@
 [
   {
-    "objectID": "industry.html",
-    "href": "industry.html",
-    "title": "Industry and Consulting",
-    "section": "",
-    "text": "In addition to my academic work, I selectively consult with external organizations and individuals. I’m experienced with validation and assessment efforts, training and development, and culture efforts at work. When I consult, I focus on developing data-driven approaches to understanding personnel at work to help my clients arrive at clear answer to tough questions."
-  },
-  {
-    "objectID": "industry.html#what-i-can-help-with",
-    "href": "industry.html#what-i-can-help-with",
-    "title": "Industry and Consulting",
-    "section": "What I can help with",
-    "text": "What I can help with\n\n\nSelection and assessment\nDesigning, validating, and evaluating assessments for hiring and development, including predicting turnover and assessing rapidly changing jobs.\n\n\nLeadership development and evaluation\nAnalyzing leader training data and translating results into clear recommendations, and research on how leaders adapt to organizational change.\n\n\nPsychometrics and measurement\nDeveloping and validating new measures, including factor analysis and modeling of survey and personality data.\n\n\nTraining design and job analysis\nJob analyses, training plans, and train-the-trainer protocols for frontline and manufacturing roles.\n\n\nSurveys and people analytics\nSurvey design, longitudinal and diary studies, and statistical analysis with R, Mplus, and Python.\n\n\nFuture-of-work research\nEvidence on technological change, automation, precarious work, and what it means for workers and employers."
-  },
-  {
-    "objectID": "industry.html#nonprofitsvolunteering-organizations",
-    "href": "industry.html#nonprofitsvolunteering-organizations",
-    "title": "Industry and Consulting",
-    "section": "Nonprofits/Volunteering Organizations",
-    "text": "Nonprofits/Volunteering Organizations\nI direct the Wright State chapter of the Volunteer Program Assessment, which provides free consulting to help local nonprofit organizations improve their programs. check it out if your organization would like to be considered."
-  },
-  {
-    "objectID": "industry.html#selected-experience",
-    "href": "industry.html#selected-experience",
-    "title": "Industry and Consulting",
-    "section": "Selected experience",
-    "text": "Selected experience\n\nHoneywell, Assessments Specialist (2023). Managed selection and developmental assessments across the enterprise, trained hiring managers, managed assessment vendors, and designed and launched a turnover-prediction assessment for international manufacturing employees.\nNiagara Bottling Company (2023–2024). Built a training and assessment plan for line operators: job analyses, train-the-trainer protocols for assessors, and collaboration with plant managers and training specialists.\nPROMOTE (2022). Analyzed leader training data and presented the results of a leadership development initiative.\nBoston Institute for Meaningful Purpose (2022–2024). Developed and ran a psychometric project to test and validate new measures of meaningful purpose at work.\nDrasgow Consulting Group (2021–2025). Contributed to a personality and military leadership meta-analysis and analyzed personality data for the U.S. Air Force, Navy, and Army."
-  },
-  {
-    "objectID": "industry.html#working-together",
-    "href": "industry.html#working-together",
-    "title": "Industry and Consulting",
-    "section": "Working together",
-    "text": "Working together\nPlease note my ability to consider working with you or your organization depends heavily upon my current project demands. If you have a question in mind, email me at nathan.baker@wright.edu with a short description of your interests and your timeline."
-  },
-  {
-    "objectID": "lab.html",
-    "href": "lab.html",
-    "title": "Join the Social Dynamics Lab",
-    "section": "",
-    "text": "My lab studies how the social environment, emotions, and traits like personality or values impact both the wellbeing and effectiveness of employees. Specifically, I am interested in how coworker-interactions and processes such as leadership guide the way in which individuals experience their jobs. I approach these projects using a variety of methodological approaches, such as multilevel structural equations modeling, meta-analysis, and various psychometric techniques.\nMy recent projects include work examining factors that result in dysfunctional outcomes from help at work, how attempts to change the emotions of others at work impacts relationships and performance, as well as projects aimed at refining how values are studied in organizations. We work in the Industrial-Organizational and Human Factors Psychology program at Wright State University, providing exposure to interdisciplinary fields of applied psychology."
-  },
-  {
-    "objectID": "lab.html#prospective-phd-students",
-    "href": "lab.html#prospective-phd-students",
-    "title": "Join the Social Dynamics Lab",
-    "section": "Prospective PhD students",
-    "text": "Prospective PhD students\nI am looking for graduate students who are curious about work, emotion, and social dynamics and who want to build strong quantitative and applied skills. My students work in a lab system, with students expected to collaborate with other members of the Social Dynamics Lab on ongoing projects. I am happy to respond to inquiry emails regarding how my lab functions and what I look for in incoming students.\nWhat I look for\n\nGenuine interest in at least one of the topics that I specialize in, and a record of curiosity (a thesis, research assistantship, or applied project)\nExperience with, or an appetite for learning, quantitative methods: multilevel modeling, structural equation modeling, meta-analysis, and psychometrics\nInitiative and good collaboration habits\n\nWhat you can expect\n\nHands-on involvement in active projects from your first year, with a path to first-authored papers and conference presentations\nTraining in advanced survey research, longitudinal designs, meta-analysis, experimental studies, and psychometrics\nOpportunities to do applied work through consulting-style projects and the department’s Volunteer Program Assessment\nHands on mentoring, with clear expectations and guidance, especially in your early years in my lab\n\n\nHow to apply\n\nApply to the PhD program through the university’s graduate admissions. Applications are due through Wright State every year on December 15th. Instructions here:\nMention my name as a faculty member you want to work with in your statement of purpose.\nOptionally, send me a short email (nathan.baker@wright.edu) with the subject line “Prospective PhD student: Your Name.” Include your CV, a few sentences on the research questions that excite you, and your research background."
-  },
-  {
-    "objectID": "lab.html#undergraduate-and-masters-students",
-    "href": "lab.html#undergraduate-and-masters-students",
-    "title": "Join the Social Dynamics Lab",
-    "section": "Undergraduate and master’s students",
-    "text": "Undergraduate and master’s students\nTime commitments permitting, I frequently work with undergarduate students interested in either honors research, or collaborating as a research assistant. Research assistant work is project dependent, so if I can’t fit you in now, I may be able to in future years."
-  },
-  {
-    "objectID": "lab.html#lab-members",
-    "href": "lab.html#lab-members",
-    "title": "Join the Social Dynamics Lab",
-    "section": "Lab members",
-    "text": "Lab members"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae and Teaching",
@@ -105,39 +42,32 @@
     "text": "Methods\nMeta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "lab.html",
+    "href": "lab.html",
+    "title": "Join the Social Dynamics Lab",
     "section": "",
-    "text": "My research asks how the social and emotional experience of work shapes people’s careers, behavior, and well-being, and how organizations can use that knowledge. Four themes run through the work.\nTODO: tighten these summaries in your own voice; each one is drafted from your CV."
+    "text": "My lab studies how the social environment, emotions, and traits like personality or values impact both the wellbeing and effectiveness of employees. Specifically, I am interested in how coworker-interactions and processes such as leadership guide the way in which individuals experience their jobs. I approach these projects using a variety of methodological approaches, such as multilevel structural equations modeling, meta-analysis, and various psychometric techniques.\nMy recent projects include work examining factors that result in dysfunctional outcomes from help at work, how attempts to change the emotions of others at work impacts relationships and performance, as well as projects aimed at refining how values are studied in organizations. We work in the Industrial-Organizational and Human Factors Psychology program at Wright State University, providing exposure to interdisciplinary fields of applied psychology."
   },
   {
-    "objectID": "research.html#themes",
-    "href": "research.html#themes",
-    "title": "Research",
-    "section": "Themes",
-    "text": "Themes\n\nEmotions and social dynamics at work\nHow do feelings spread, and how do social goals and needs shape what people do with them? I study emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people’s basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.\nSelected: “Unhelpful Support: Threats to basic needs predict negative evaluations of help” (SIOP 2026); “How We Feel: Understanding the emergence of team emotions” (SIOP 2024); “Social Functions of Emotional Contagion” (SIOP 2023).\n\n\nLeadership, personality, and individual differences\nWhich personality traits predict leader emergence and effectiveness, and where does the signal sit: in broad traits or in narrower facets? My meta-analysis of personality facets, leader effectiveness, and leader emergence appeared in the Journal of Applied Psychology and was named an Editor’s Choice article. I have also analyzed personality data for U.S. military branches and contributed to work on non-cognitive assessment for officer selection.\nSelected: Baker, Scott, Nye, Chernyshenko, Park, & Omori (2026), Journal of Applied Psychology.\n\n\nPrecarious work and the future of work\nWhat happens to workers’ identities, needs, and career sustainability when work is platform-based, automated, or unstable? With colleagues, I have studied gig drivers’ identity maintenance and basic need fulfillment, how technological change affects similar occupations, alternative careers for truck drivers in an era of autonomous vehicles (an NSF-funded project), and technostress among older workers.\nSelected: Van Fossen et al. (2025), Journal of Organizational Behavior; Van Fossen et al. (2026), Career Development International; Wang et al. (2023), Transportation Research Interdisciplinary Perspectives.\n\n\nWell-being, health, and measurement\nHow do stressors such as workplace violence, pandemic-era disruption, and exhaustion affect workers, and how do we measure the constructs that matter, such as meaningful purpose at work, with rigor? I work on occupational health psychology questions and on psychometric validation, and I care about the quality of survey research itself, including the costs of spam responses in online samples.\nSelected: Arnetz et al. (2025), Journal of Advanced Nursing; Agrawal et al. (2025), Research Ethics; Chang et al. (2021), Occupational Health Science."
+    "objectID": "lab.html#prospective-phd-students",
+    "href": "lab.html#prospective-phd-students",
+    "title": "Join the Social Dynamics Lab",
+    "section": "Prospective PhD students",
+    "text": "Prospective PhD students\nI am looking for graduate students who are curious about work, emotion, and social dynamics and who want to build strong quantitative and applied skills. My students work in a lab system, with students expected to collaborate with other members of the Social Dynamics Lab on ongoing projects. I am happy to respond to inquiry emails regarding how my lab functions and what I look for in incoming students.\nWhat I look for\n\nGenuine interest in at least one of the topics that I specialize in, and a record of curiosity (a thesis, research assistantship, or applied project)\nExperience with, or an appetite for learning, quantitative methods: multilevel modeling, structural equation modeling, meta-analysis, and psychometrics\nInitiative and good collaboration habits\n\nWhat you can expect\n\nHands-on involvement in active projects from your first year, with a path to first-authored papers and conference presentations\nTraining in advanced survey research, longitudinal designs, meta-analysis, experimental studies, and psychometrics\nOpportunities to do applied work through consulting-style projects and the department’s Volunteer Program Assessment\nHands on mentoring, with clear expectations and guidance, especially in your early years in my lab\n\n\nHow to apply\n\nApply to the PhD program through the university’s graduate admissions. Applications are due through Wright State every year on December 15th. Instructions here:\nMention my name as a faculty member you want to work with in your statement of purpose.\nOptionally, send me a short email (nathan.baker@wright.edu) with the subject line “Prospective PhD student: Your Name.” Include your CV, a few sentences on the research questions that excite you, and your research background."
   },
   {
-    "objectID": "research.html#methods",
-    "href": "research.html#methods",
-    "title": "Research",
-    "section": "Methods",
-    "text": "Methods\nMeta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics"
+    "objectID": "lab.html#undergraduate-and-masters-students",
+    "href": "lab.html#undergraduate-and-masters-students",
+    "title": "Join the Social Dynamics Lab",
+    "section": "Undergraduate and master’s students",
+    "text": "Undergraduate and master’s students\nTime commitments permitting, I frequently work with undergarduate students interested in either honors research, or collaborating as a research assistant. Research assistant work is project dependent, so if I can’t fit you in now, I may be able to in future years."
   },
   {
-    "objectID": "research.html#current-projects",
-    "href": "research.html#current-projects",
-    "title": "Research",
-    "section": "Current projects",
-    "text": "Current projects\nTODO: list 2–4 active projects with a one-line description each, for example the small-business-manager seed project funded by the Lowman-Richardson grant. Remove anything you don’t want public yet."
-  },
-  {
-    "objectID": "research.html#funding",
-    "href": "research.html#funding",
-    "title": "Research",
-    "section": "Funding",
-    "text": "Funding\n\nLowman-Richardson Consulting and I-O Psychology Research Grant (2026): seed project on the unique challenges faced by small business managers.\nNational Defense Science and Engineering Graduate Fellowship, Army Research Office (2022–2025): study of misinformation diffusion within networks."
+    "objectID": "lab.html#lab-members",
+    "href": "lab.html#lab-members",
+    "title": "Join the Social Dynamics Lab",
+    "section": "Lab members",
+    "text": "Lab members"
   },
   {
     "objectID": "publications.html",
@@ -196,6 +126,76 @@
     "text": "Selected presentations\n\n\nBaker, N. M. (2026). Unhelpful support: Threats to basic needs predict negative evaluations of help. Symposium, SIOP Annual Conference, New Orleans, LA.\nJeong, S., Baker, N. M., Van Fossen, J. A., Schuster, A. M., Chang, C.-H., & Ford, J. K. (2026). Career transition decisions: Age differences in valuing fit versus prestige. Poster, SIOP Annual Conference, New Orleans, LA.\nBaker, N. M., Scott, W., Nye, C., Chernyshenko, O., & Park, H.-W. (2025). A narrower look: Meta-analytic relationships between personality facets and leader outcomes across contexts. Symposium, SIOP Annual Conference, Denver, CO.\nBaker, N. M., Van Fossen, J. A., Watson, G. P., Schuster, A. M., Chang, C.-H., & Cotten, S. R. (2024). Light and dark paths for identity viability in precarious work: Basic need fulfillment for gig drivers. European Academy of Occupational Health Psychology, Granada, Spain.\nBaker, N. M. (2024). How we feel: Understanding the emergence of team emotions. Poster, SIOP Annual Conference, Chicago, IL.\nBaker, N. M., & Chang, C.-H. (2023). Social functions of emotional contagion: Social goals moderate the spread of emotions. Poster, SIOP Annual Conference, Boston, MA.\nBaker, N. M., Marquez, S., & Chang, C.-H. (2023). Extra-work cognitions predict next-day incivility: A daily diary study of assistant professors. Symposium, SIOP Annual Conference, Boston, MA.\nBaker, N. M. (2025). Multilevel modeling primer. Invited statistical workshop for graduate students, Michigan State University."
   },
   {
+    "objectID": "industry.html",
+    "href": "industry.html",
+    "title": "Industry and Consulting",
+    "section": "",
+    "text": "In addition to my academic work, I selectively consult with external organizations and individuals. I’m experienced with validation and assessment efforts, training and development, and culture efforts at work. When I consult, I focus on developing data-driven approaches to understanding personnel at work to help my clients arrive at clear answer to tough questions."
+  },
+  {
+    "objectID": "industry.html#what-i-can-help-with",
+    "href": "industry.html#what-i-can-help-with",
+    "title": "Industry and Consulting",
+    "section": "What I can help with",
+    "text": "What I can help with\n\n\nSelection and assessment\nDesigning, validating, and evaluating assessments for hiring and development, including predicting turnover and assessing rapidly changing jobs.\n\n\nLeadership development and evaluation\nAnalyzing leader training data and translating results into clear recommendations, and research on how leaders adapt to organizational change.\n\n\nPsychometrics and measurement\nDeveloping and validating new measures, including factor analysis and modeling of survey and personality data.\n\n\nTraining design and job analysis\nJob analyses, training plans, and train-the-trainer protocols for frontline and manufacturing roles.\n\n\nSurveys and people analytics\nSurvey design, longitudinal and diary studies, and statistical analysis with R, Mplus, and Python.\n\n\nFuture-of-work research\nEvidence on technological change, automation, precarious work, and what it means for workers and employers."
+  },
+  {
+    "objectID": "industry.html#nonprofitsvolunteering-organizations",
+    "href": "industry.html#nonprofitsvolunteering-organizations",
+    "title": "Industry and Consulting",
+    "section": "Nonprofits/Volunteering Organizations",
+    "text": "Nonprofits/Volunteering Organizations\nI direct the Wright State chapter of the Volunteer Program Assessment, which provides free consulting to help local nonprofit organizations improve their programs. check it out if your organization would like to be considered."
+  },
+  {
+    "objectID": "industry.html#selected-experience",
+    "href": "industry.html#selected-experience",
+    "title": "Industry and Consulting",
+    "section": "Selected experience",
+    "text": "Selected experience\n\nHoneywell, Assessments Specialist (2023). Managed selection and developmental assessments across the enterprise, trained hiring managers, managed assessment vendors, and designed and launched a turnover-prediction assessment for international manufacturing employees.\nNiagara Bottling Company (2023–2024). Built a training and assessment plan for line operators: job analyses, train-the-trainer protocols for assessors, and collaboration with plant managers and training specialists.\nPROMOTE (2022). Analyzed leader training data and presented the results of a leadership development initiative.\nBoston Institute for Meaningful Purpose (2022–2024). Developed and ran a psychometric project to test and validate new measures of meaningful purpose at work.\nDrasgow Consulting Group (2021–2025). Contributed to a personality and military leadership meta-analysis and analyzed personality data for the U.S. Air Force, Navy, and Army."
+  },
+  {
+    "objectID": "industry.html#working-together",
+    "href": "industry.html#working-together",
+    "title": "Industry and Consulting",
+    "section": "Working together",
+    "text": "Working together\nPlease note my ability to consider working with you or your organization depends heavily upon my current project demands. If you have a question in mind, email me at nathan.baker@wright.edu with a short description of your interests and your timeline."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research asks how the social and emotional experience of work shapes people’s careers, behavior, and well-being, and how organizations can use that knowledge. Four themes run through the work.\nTODO: tighten these summaries in your own voice; each one is drafted from your CV."
+  },
+  {
+    "objectID": "research.html#themes",
+    "href": "research.html#themes",
+    "title": "Research",
+    "section": "Themes",
+    "text": "Themes\n\nEmotions and social dynamics at work\nHow do feelings spread, and how do social goals and needs shape what people do with them? I study emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people’s basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.\nSelected: “Unhelpful Support: Threats to basic needs predict negative evaluations of help” (SIOP 2026); “How We Feel: Understanding the emergence of team emotions” (SIOP 2024); “Social Functions of Emotional Contagion” (SIOP 2023).\n\n\nLeadership, personality, and individual differences\nWhich personality traits predict leader emergence and effectiveness, and where does the signal sit: in broad traits or in narrower facets? My meta-analysis of personality facets, leader effectiveness, and leader emergence appeared in the Journal of Applied Psychology and was named an Editor’s Choice article. I have also analyzed personality data for U.S. military branches and contributed to work on non-cognitive assessment for officer selection.\nSelected: Baker, Scott, Nye, Chernyshenko, Park, & Omori (2026), Journal of Applied Psychology.\n\n\nPrecarious work and the future of work\nWhat happens to workers’ identities, needs, and career sustainability when work is platform-based, automated, or unstable? With colleagues, I have studied gig drivers’ identity maintenance and basic need fulfillment, how technological change affects similar occupations, alternative careers for truck drivers in an era of autonomous vehicles (an NSF-funded project), and technostress among older workers.\nSelected: Van Fossen et al. (2025), Journal of Organizational Behavior; Van Fossen et al. (2026), Career Development International; Wang et al. (2023), Transportation Research Interdisciplinary Perspectives.\n\n\nWell-being, health, and measurement\nHow do stressors such as workplace violence, pandemic-era disruption, and exhaustion affect workers, and how do we measure the constructs that matter, such as meaningful purpose at work, with rigor? I work on occupational health psychology questions and on psychometric validation, and I care about the quality of survey research itself, including the costs of spam responses in online samples.\nSelected: Arnetz et al. (2025), Journal of Advanced Nursing; Agrawal et al. (2025), Research Ethics; Chang et al. (2021), Occupational Health Science."
+  },
+  {
+    "objectID": "research.html#methods",
+    "href": "research.html#methods",
+    "title": "Research",
+    "section": "Methods",
+    "text": "Methods\nMeta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics"
+  },
+  {
+    "objectID": "research.html#current-projects",
+    "href": "research.html#current-projects",
+    "title": "Research",
+    "section": "Current projects",
+    "text": "Current projects\nTODO: list 2–4 active projects with a one-line description each, for example the small-business-manager seed project funded by the Lowman-Richardson grant. Remove anything you don’t want public yet."
+  },
+  {
+    "objectID": "research.html#funding",
+    "href": "research.html#funding",
+    "title": "Research",
+    "section": "Funding",
+    "text": "Funding\n\nLowman-Richardson Consulting and I-O Psychology Research Grant (2026): seed project on the unique challenges faced by small business managers.\nNational Defense Science and Engineering Graduate Fellowship, Army Research Office (2022–2025): study of misinformation diffusion within networks."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Nathan Baker, PhD",
@@ -207,7 +207,7 @@
     "href": "index.html#research-ongoing-themes",
     "title": "Nathan Baker, PhD",
     "section": "Research & Ongoing Themes:",
-    "text": "Research & Ongoing Themes:\n\nEmotions and social dynamics at work\nHow do feelings spread, and how do social goals and needs shape what people do with them? I am interested in emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people’s basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.\nSelected: “Unhelpful Support: Threats to basic needs predict negative evaluations of help” (SIOP 2026); “How We Feel: Understanding the emergence of team emotions” (SIOP 2024); “Social Functions of Emotional Contagion” (SIOP 2023).\n\n\nLeadership, personality, and individual differences\nI’m interested in how values influence beliefs and motivation, the role of personality in social processes such as leadership and teamwork, and contextual effects upon these processes.\nSelected: Baker, Scott, Nye, Chernyshenko, Park, & Omori (2026), Journal of Applied Psychology.\n\n\nUnique Work Contexts\nI’m interested in applying organizational theories and research to areas such as small business research, focused on examining the unique challenges faced by these workers.\nSelected:Lowman-Richardson Consulting and I-O Psychology Research Grant** (2026): seed project on the unique challenges faced by small business managers"
+    "text": "Research & Ongoing Themes:\n\nEmotions and social dynamics at work\nHow do feelings spread, and how do social goals and needs shape what people do with them? I am interested in emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people’s basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.\n\n\nLeadership, personality, and individual differences\nI’m interested in how values influence beliefs and motivation, the role of personality in social processes such as leadership and teamwork, and contextual effects upon these processes.\n\n\nUnique Work Contexts\nHow can we apply organizational theories and research to areas such as small business research? My emerging work focuses on examining the unique challenges faced by these workers.\n\n\nLooking for something specific?\n\n\n\nProspective students\nI am recruiting motivated graduate students interested in work, emotion, and social dynamics. See how to join the lab →\n\n\n\nIndustry partners\nSelection, assessment, leadership development, psychometrics, and survey research. See my consulting experience →\n\n\nNews\n\n\n2026 “The Many Facets of Leadership” (Journal of Applied Psychology) was selected as an Editor’s Choice article.\n2026 Presented work at the SIOP Annual Conference in New Orleans on how unhelpful support threatens basic needs, and on age differences in career transition decisions.\n2025 Joined Wright State University and began directing the department’s Volunteer Program Assessment, which provides free consulting to nonprofits."
   },
   {
     "objectID": "index.html#news",
