@@ -62,9 +62,6 @@ I'm interested in how values influence beliefs and motivation, the role of perso
 I'm interested in applying organizational theories and research to areas such as small business research, focused on examining the unique challenges faced by these workers. 
 
 *Selected:*Lowman-Richardson Consulting and I-O Psychology Research Grant** (2026): seed project on the unique challenges faced by small business managers
-## Methods
-
-Meta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics
 
 ## News
 
