@@ -44,10 +44,6 @@ I am recruiting motivated graduate students interested in work, emotion, and soc
 Selection, assessment, leadership development, psychometrics, and survey research. [See my consulting experience →](industry.qmd)
 :::
 ::: {.card-box}
-### My research
-Leadership and personality, emotions at work, and well-being. [Explore the research →](research.qmd)
-:::
-:::
 
 ## Research & Ongoing Themes:
 
