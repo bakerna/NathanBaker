@@ -14,8 +14,8 @@ website:
     background: primary
     search: false
     left:
-      - text: "Research"
-        href: research.qmd
+     # - text: "Research"
+     #   href: research.qmd
       - text: "Publications"
         href: publications.qmd
       - text: "Join the Lab"
