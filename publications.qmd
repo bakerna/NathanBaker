@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-Names in bold are mine. <span class="todo">TODO: add a "Full list on Google Scholar" link here once your profile is set up.</span>
+Names in bold are mine. 
 
 <!--
 HOW TO ADD A PAPER: copy any line below into the right year (add a new "## YEAR" heading at the top if needed).
@@ -47,10 +47,6 @@ To link a paper, add [PDF](https://...) or [DOI](https://doi.org/...) at the end
 - Nye, C., Omori, C. L., Drasgow, F., Chernyshenko, O., Stark, S., **Baker, N.**, & Scott, W. (2022). *Development of a computer adaptive non-cognitive test for officer assessment applications: Research plan* [Technical report].
 
 :::
-
-## Manuscripts under review
-
-<span class="todo">TODO: you have three manuscripts under review. Most people either leave this section out until papers are accepted or list them as "under review" with a preprint link once one exists. Delete this heading if you'd rather not list them.</span>
 
 ## Selected presentations
 
