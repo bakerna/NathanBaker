@@ -15,7 +15,7 @@ about:
     # TODO: uncomment and add your profile URLs
     # - icon: mortarboard
     #   text: Google Scholar
-    #   href: https://scholar.google.com/citations?user=YOUR_ID
+    #   href: https://scholar.google.com/citations?user=TnosyFsAAAAJ&hl=en&oi=ao
     # - icon: person-badge
     #   text: ORCID
     #   href: https://orcid.org/0000-0000-0000-0000
@@ -47,7 +47,7 @@ Selection, assessment, leadership development, psychometrics, and survey researc
 :::
 ::: {.card-box}
 ### My research
-Leadership and personality, precarious work, emotions at work, and well-being. [Explore the research →](research.qmd)
+Leadership and personality, emotions at work, and well-being. [Explore the research →](research.qmd)
 :::
 :::
 
