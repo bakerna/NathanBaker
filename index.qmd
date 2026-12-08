@@ -32,6 +32,20 @@ Welcome! I am an organizational psychologist with a deep interest in how people 
 
 I earned my PhD in Organizational Psychology from Michigan State University in 2025, and I joined Wright State that summer. I am passionate about my teaching and mentoring roles, and am always interested in connecting with driven students at all levels.
 
+## Research & Ongoing Themes:
+
+### Emotions and social dynamics at work
+
+How do feelings spread, and how do social goals and needs shape what people do with them? I am interested in emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people's basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.
+
+### Leadership, personality, and individual differences
+
+I'm interested in how values influence beliefs and motivation, the role of personality in social processes such as leadership and teamwork, and contextual effects upon these processes. 
+
+### Unique Work Contexts
+
+How can we apply organizational theories and research to areas such as small business research? My emerging work focuses on examining the unique challenges faced by these workers. 
+
 ### Looking for something specific?
 
 ::: {.cards}
@@ -42,26 +56,6 @@ I am recruiting motivated graduate students interested in work, emotion, and soc
 ::: {.card-box}
 ### Industry partners
 Selection, assessment, leadership development, psychometrics, and survey research. [See my consulting experience →](industry.qmd)
-
-## Research & Ongoing Themes:
-
-### Emotions and social dynamics at work
-
-How do feelings spread, and how do social goals and needs shape what people do with them? I am interested in emotional contagion in teams, the conditions under which social goals change how emotions spread, and how help and support are perceived when they threaten people's basic needs. I also use daily diary designs to follow how thoughts and feelings carry from one workday into the next, including among early-career faculty.
-
-*Selected:* "Unhelpful Support: Threats to basic needs predict negative evaluations of help" (SIOP 2026); "How We Feel: Understanding the emergence of team emotions" (SIOP 2024); "Social Functions of Emotional Contagion" (SIOP 2023).
-
-### Leadership, personality, and individual differences
-
-I'm interested in how values influence beliefs and motivation, the role of personality in social processes such as leadership and teamwork, and contextual effects upon these processes. 
-
-*Selected:* Baker, Scott, Nye, Chernyshenko, Park, & Omori (2026), *Journal of Applied Psychology*.
-
-### Unique Work Contexts
-
-I'm interested in applying organizational theories and research to areas such as small business research, focused on examining the unique challenges faced by these workers. 
-
-*Selected:*Lowman-Richardson Consulting and I-O Psychology Research Grant** (2026): seed project on the unique challenges faced by small business managers
 
 ## News
 
