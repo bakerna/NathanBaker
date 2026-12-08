@@ -56,6 +56,8 @@ I am recruiting motivated graduate students interested in work, emotion, and soc
 ::: {.card-box}
 ### Industry partners
 Selection, assessment, leadership development, psychometrics, and survey research. [See my consulting experience →](industry.qmd)
+:::
+::: {.card-box}
 
 ## News
 
