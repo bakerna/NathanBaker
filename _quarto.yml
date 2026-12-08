@@ -20,11 +20,11 @@ website:
         href: publications.qmd
       - text: "Join the Lab"
         href: lab.qmd
-      - text: "Industry"
+      - text: "Consulting and Industry"
         href: industry.qmd
-      - text: "Teaching"
-        href: teaching.qmd
-      - text: "CV"
+      #- text: "Teaching"
+      #  href: teaching.qmd
+      - text: "Vitae and Teaching"
         href: cv.qmd
   page-footer:
     left: "© 2026 Nathan Baker"
