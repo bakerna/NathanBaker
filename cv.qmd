@@ -1,5 +1,5 @@
 ---
-title: "Curriculum Vitae"
+title: "Curriculum Vitae and Teaching "
 ---
 
 ::: {.callout-note appearance="minimal"}
@@ -22,3 +22,19 @@ title: "Curriculum Vitae"
 ## Professional affiliations
 
 Society for Industrial and Organizational Psychology (SIOP) · Academy of Management (AOM)
+
+## Wright State University
+
+I teach at the undergraduate and graduate levels, with an emphasis on research methods, measurement, and the social psychology of organizations. I focus on engaging students through innovative approaches, such as flipped classroom appraoches for teaching statistics and coding. 
+
+**Graduate**
+
+- **PSY 8630: Psychometrics.** Classical test theory, emerging analytic techniques, and applied measurement issues.
+- **PSY 7040: Social Psychology.** Social psychological theory and its organizational applications.
+- **PSY 7030: Personality Psychology.** Theories of personality and individual differences.
+
+**Undergraduate**
+
+- **PSY 4000: Power and Persuasion Capstone.** Theories of social influence, leadership, and attitude change.
+- **PSY 4020: Advanced Statistics and Research Methods.** Data analysis and programming skills for psychology.
+- **PSY 2020: Careers in Psychology.** First-year seminar that introduces students to the major and to careers in psychology.
