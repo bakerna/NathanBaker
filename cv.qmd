@@ -38,3 +38,7 @@ I teach at the undergraduate and graduate levels, with an emphasis on research m
 - **PSY 4000: Power and Persuasion Capstone.** Theories of social influence, leadership, and attitude change.
 - **PSY 4020: Advanced Statistics and Research Methods.** Data analysis and programming skills for psychology.
 - **PSY 2020: Careers in Psychology.** First-year seminar that introduces students to the major and to careers in psychology.
+
+## Methods
+
+Meta-analysis · multilevel modeling · structural equation modeling · daily diary and experience-sampling methods · longitudinal and experimental designs · psychometrics (CFA, EFA) · social network analysis and agent-based modeling · qualitative analysis · R, Mplus, Python, Qualtrics
