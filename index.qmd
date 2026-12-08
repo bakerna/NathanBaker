@@ -32,8 +32,6 @@ Welcome! I am an organizational psychologist with a deep interest in how people 
 
 I earned my PhD in Organizational Psychology from Michigan State University in 2025, and I joined Wright State that summer. I am passionate about my teaching and mentoring roles, and am always interested in connecting with driven students at all levels. 
 
-<span class="todo">TODO: add one or two personal sentences here (what drew you to this work, what you're excited about now).</span>
-
 ### Looking for something specific?
 
 ::: {.cards}
