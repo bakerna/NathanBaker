@@ -14,8 +14,8 @@ about:
       href: http://www.linkedin.com/in/nathan-baker-6528bb132
     # TODO: uncomment and add your profile URLs
     # - icon: mortarboard
-    #   text: Google Scholar
-    #   href: https://scholar.google.com/citations?user=TnosyFsAAAAJ&hl=en&oi=ao
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=TnosyFsAAAAJ&hl=en&oi=ao
     # - icon: person-badge
     #   text: ORCID
     #   href: https://orcid.org/0000-0000-0000-0000
@@ -28,9 +28,9 @@ about:
 Industrial-Organizational and Human Factors Psychology Program\
 Wright State University, Dayton, Ohio
 
-I study how people experience, navigate, and are shaped by the social side of work: the emotions that spread through teams, the leadership and personality traits that predict who rises and who succeeds, and the pressures of precarious and rapidly changing jobs. My work uses meta-analysis, daily diary and experience-sampling designs, and multilevel modeling, and I partner with organizations on selection, assessment, and leadership development.
+Welcome! I am an organizational psychologist with a deep interest in how people experience, navigate, and are shaped by the social side of work: the emotions that spread through teams, the leadership and personality traits that predict who rises and who succeeds, and the pressures of precarious or changing industries (for instance, I am increasingly studying the unique challenges facing small business workers). My work uses meta-analysis, daily diary and experience-sampling designs, and multilevel modeling, and I partner with organizations on selection, assessment, and organizational culture.
 
-I earned my PhD in Organizational Psychology from Michigan State University in 2025, and I joined Wright State that summer.
+I earned my PhD in Organizational Psychology from Michigan State University in 2025, and I joined Wright State that summer. I am passionate about my teaching and mentoring roles, and am always interested in connecting with driven students at all levels. 
 
 <span class="todo">TODO: add one or two personal sentences here (what drew you to this work, what you're excited about now).</span>
 
