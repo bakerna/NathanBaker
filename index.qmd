@@ -13,9 +13,9 @@ about:
       text: LinkedIn
       href: http://www.linkedin.com/in/nathan-baker-6528bb132
     # TODO: uncomment and add your profile URLs
-    # - icon: mortarboard
+    - icon: mortarboard
       text: Google Scholar
-      href: https://scholar.google.com/citations?user=TnosyFsAAAAJ&hl=en&oi=ao
+      href: https://scholar.google.com/citations?user=TnosyFsAAAAJ
     # - icon: person-badge
     #   text: ORCID
     #   href: https://orcid.org/0000-0000-0000-0000
