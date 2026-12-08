@@ -2,9 +2,7 @@
 title: "Publications"
 ---
 
-Names in bold are mine. 
-text: Google Scholar
-href: https://scholar.google.com/citations?user=TnosyFsAAAAJ&hl=en&oi=ao 
+Names in bold are mine. [Scholar Page](https://scholar.google.com/citations?user=TnosyFsAAAAJ)
 
 <!--
 HOW TO ADD A PAPER: copy any line below into the right year (add a new "## YEAR" heading at the top if needed).
