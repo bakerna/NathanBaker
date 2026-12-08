@@ -3,7 +3,7 @@ title: "Curriculum Vitae"
 ---
 
 ::: {.callout-note appearance="minimal"}
-[Download my CV (PDF)](files/Baker_CV.pdf){.btn .btn-primary} 
+[Download my CV (PDF)](files/Baker_CV.pdf){target="_blank"}
 :::
 
 ## At a glance
